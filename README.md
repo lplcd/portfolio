@@ -10,8 +10,6 @@
 $ mise trust
 $ mise install
 $ pnpm install
-$ chmod +x .husky/pre-commit
-$ pnpm prepare
 $ pnpm dev
 ```
 
