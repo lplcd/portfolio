@@ -25,7 +25,9 @@ export const isKonamiCommand = (keySequence: KeySequence): boolean => {
     return false;
   }
 
-  return keySequence.every((key, index) => key === konamiCommandSequence[index]);
+  return keySequence.every(
+    (key, index) => key === konamiCommandSequence[index],
+  );
 };
 
 /**
