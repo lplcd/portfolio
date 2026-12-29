@@ -11,7 +11,7 @@ on:
     types:
       - completed
     branches:
-      - 'dependabot/**'
+      - "dependabot/**"
   workflow_dispatch:
 
 permissions:
